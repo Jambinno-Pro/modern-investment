@@ -228,8 +228,6 @@ export default function SiteFooter() {
           <p>© {year ?? 2026} Modern Investments. All Rights Reserved.</p>
 
           <p>
-            Crafted with{" "}
-            <span className="font-semibold text-[#F58200]">Excellence</span> ·
             Developed by{" "}
             <a
               href="https://jspcode.com"
