@@ -229,7 +229,16 @@ export default function SiteFooter() {
 
           <p>
             Crafted with{" "}
-            <span className="font-semibold text-[#F58200]">Excellence</span>
+            <span className="font-semibold text-[#F58200]">Excellence</span> ·
+            Developed by{" "}
+            <a
+              href="https://jspcode.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#F58200] hover:underline"
+            >
+              JSPCode
+            </a>
           </p>
         </div>
       </div>
